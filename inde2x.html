@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Delivery Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    .underline-wave {
+      position: relative;
+      display: inline-block;
+    }
+    .underline-wave::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 4px;
+      background: #ff5454;
+      border-radius: 999px;
+      transform: rotate(-1.5deg);
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+
+  <!-- HEADER -->
+  <header class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+    <a href="index.html" class="w-10 h-10 rounded-full bg-red-500 text-white font-bold text-xl flex items-center justify-center shadow">
+      F
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-700">
+      <a href="#" class="text-red-500 font-semibold">Home</a>
+      <a href="#dishes" class="hover:text-red-500">Menu</a>
+      <a href="#works" class="hover:text-red-500">Services</a>
+      <a href="#reaction" class="hover:text-red-500">Food Carts</a>
+    </nav>
+
+    <div class="flex items-center gap-4">
+      <button class="w-9 h-9 rounded-full flex items-center justify-center text-gray-600 hover:bg-gray-100">
+        🔍
+      </button>
+      <button class="relative w-10 h-10 rounded-full bg-white border border-gray-200 shadow-sm flex items-center justify-center">
+        🛍️
+        <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-red-500 text-white text-[10px] flex items-center justify-center">2</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="max-w-6xl mx-auto px-6 pt-10 pb-20 flex flex-col lg:flex-row items-center gap-12">
+    <!-- Left Content -->
+    <div class="w-full lg:w-1/2">
+      <div class="inline-flex items-center gap-2 bg-red-50 border border-red-100 rounded-full px-3 py-1 text-xs font-medium text-gray-700">
+        <span class="bg-red-500 text-white rounded-full px-2 py-0.5 text-[10px]">🥗</span>
+        Eat healthy, Stay Healthy
+      </div>
+
+      <h1 class="mt-6 text-4xl sm:text-5xl font-extrabold leading-tight text-gray-900">
+        Be The <span class="text-red-500">First</span><br />
+        Delivery &amp;<br />
+        Easy Pick Up
+      </h1>
+
+      <p class="mt-4 text-sm text-gray-500 max-w-md leading-relaxed">
+        We will deliver your food within 30 minutes in your town, if we would fail, we will give the food free.
+      </p>
+
+      <div class="mt-7 flex items-center gap-4">
+        <a href="#dishes" class="bg-red-500 hover:bg-red-600 text-white text-sm font-medium px-6 py-3 rounded-lg shadow-lg shadow-red-200">
+          Order Now →
+        </a>
+        <a href="#works" class="border border-red-300 text-red-500 hover:bg-red-50 text-sm font-medium px-6 py-3 rounded-lg">
+          Book a Table
+        </a>
+      </div>
+
+      <!-- Mini food cards -->
+      <div class="mt-10 flex flex-wrap gap-4">
+        <div class="w-28 bg-white rounded-2xl shadow-md border border-gray-100 p-3 text-center">
+          <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=160&h=160&fit=crop" alt="Chicken biryani" class="w-14 h-14 rounded-full object-cover mx-auto -mt-6 border-2 border-white shadow">
+          <p class="mt-2 text-xs font-semibold text-red-500">Chicken biryani</p>
+        </div>
+
+        <div class="w-28 bg-white rounded-2xl shadow-md border border-red-300 p-3 text-center">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=160&h=160&fit=crop" alt="Hundi mutton" class="w-14 h-14 rounded-full object-cover mx-auto -mt-6 border-2 border-white shadow">
+          <p class="mt-2 text-xs font-semibold text-red-500">Hundi mutton</p>
+        </div>
+
+        <div class="w-28 bg-white rounded-2xl shadow-md border border-gray-100 p-3 text-center">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=160&h=160&fit=crop" alt="Kala bhuna" class="w-14 h-14 rounded-full object-cover mx-auto -mt-6 border-2 border-white shadow">
+          <p class="mt-2 text-xs font-semibold text-red-500">Kala bhuna</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Content -->
+    <div class="w-full lg:w-1/2 relative flex flex-col items-center">
+      <div class="relative w-full max-w-sm bg-neutral-900 rounded-3xl p-4 shadow-2xl">
+        <!-- Discount badge -->
+        <div class="absolute -left-6 top-10 bg-white rounded-2xl shadow-lg p-3 w-32 z-10">
+          <div class="w-6 h-6 rounded-full bg-red-500 text-white text-xs font-bold flex items-center justify-center absolute -top-2 -right-2">%</div>
+          <p class="text-red-500 font-bold text-lg leading-none">10%</p>
+          <p class="text-[11px] text-gray-600 mt-1">Discount<br>for 2 orders</p>
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&h=800&fit=crop" alt="Burger" class="w-full h-80 object-cover rounded-2xl">
+
+        <!-- Arrow controls -->
+        <div class="flex items-center justify-center gap-3 -mb-7 mt-2">
+          <button class="w-12 h-9 rounded-lg bg-white border border-gray-200 shadow text-gray-500">←</button>
+          <button class="w-12 h-9 rounded-lg bg-red-500 text-white shadow">→</button>
+        </div>
+      </div>
+
+      <div class="mt-10 flex items-center gap-3 max-w-xs">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-white shadow">
+        <div class="border-l-2 border-red-400 pl-3">
+          <p class="text-xs text-gray-600">We will deliver your food within 30 minutes in your town.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR DISHES -->
+  <section id="dishes" class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-extrabold text-center">
+      Our Popular <span class="underline-wave">Dishes</span>
+    </h2>
+
+    <div class="mt-16 flex flex-col md:flex-row gap-8 justify-center">
+      <!-- Dish 1 -->
+      <div class="w-full md:w-1/3 bg-white rounded-3xl border border-gray-100 shadow-sm p-6 pt-16 relative text-center">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=240&h=240&fit=crop" alt="Kala Bhuna" class="w-28 h-28 rounded-full object-cover mx-auto border-4 border-white shadow-lg absolute -top-14 left-1/2 -translate-x-1/2">
+        <div class="flex justify-between items-center text-xs text-gray-600 mb-3">
+          <span>⭐ <strong>4.5</strong></span>
+          <span>🤍 <strong>1.5k</strong></span>
+        </div>
+        <h3 class="font-bold text-lg">Kala Bhuna</h3>
+        <p class="text-xs text-gray-500 mt-2">We will deliver your food within 30 minutes in your town, if we would.</p>
+        <div class="mt-5 flex items-center justify-between">
+          <strong class="text-lg">$50.99</strong>
+          <button class="border border-gray-200 hover:border-red-400 text-xs font-medium px-4 py-2 rounded-lg">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Dish 2 (highlighted) -->
+      <div class="w-full md:w-1/3 bg-white rounded-3xl border border-gray-100 shadow-xl p-6 pt-16 relative text-center">
+        <img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=240&h=240&fit=crop" alt="Meat Cu" class="w-28 h-28 rounded-full object-cover mx-auto border-4 border-white shadow-lg absolute -top-14 left-1/2 -translate-x-1/2">
+        <div class="flex justify-between items-center text-xs text-gray-600 mb-3">
+          <span>⭐ <strong>4.5</strong></span>
+          <span class="text-red-500">❤️ <strong>1.5k</strong></span>
+        </div>
+        <h3 class="font-bold text-lg">Meat Cu</h3>
+        <p class="text-xs text-gray-500 mt-2">We will deliver your food within 30 minutes in your town, if we would.</p>
+        <div class="mt-5 flex items-center justify-between">
+          <strong class="text-lg">$50.99</strong>
+          <button class="border border-red-200 text-red-500 hover:bg-red-50 text-xs font-medium px-4 py-2 rounded-lg">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Dish 3 -->
+      <div class="w-full md:w-1/3 bg-white rounded-3xl border border-gray-100 shadow-sm p-6 pt-16 relative text-center">
+        <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=240&h=240&fit=crop" alt="Chose your Meals" class="w-28 h-28 rounded-full object-cover mx-auto border-4 border-white shadow-lg absolute -top-14 left-1/2 -translate-x-1/2">
+        <div class="flex justify-between items-center text-xs text-gray-600 mb-3">
+          <span>⭐ <strong>4.5</strong></span>
+          <span>🤍 <strong>1.5k</strong></span>
+        </div>
+        <h3 class="font-bold text-lg">Chose your Meals</h3>
+        <p class="text-xs text-gray-500 mt-2">We will deliver your food within 30 minutes in your town, if we would.</p>
+        <div class="mt-5 flex items-center justify-between">
+          <strong class="text-lg">$50.99</strong>
+          <button class="border border-gray-200 hover:border-red-400 text-xs font-medium px-4 py-2 rounded-lg">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-10 text-center">
+      <a href="#" class="inline-block bg-red-500 hover:bg-red-600 text-white text-xs font-medium px-6 py-3 rounded-lg shadow-md shadow-red-200">
+        See All Dishes →
+      </a>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="works" class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-extrabold text-center">
+      How does it <span class="underline-wave">Works</span>
+    </h2>
+
+    <div class="mt-14 flex flex-col md:flex-row gap-8 justify-center">
+      <div class="w-full md:w-1/3 bg-white rounded-3xl border border-gray-100 shadow-sm p-8 text-center">
+        <div class="w-20 h-20 rounded-full bg-white shadow-md mx-auto flex items-center justify-center text-3xl">🍗</div>
+        <h3 class="mt-5 font-bold text-red-500">Chose your Meals</h3>
+        <p class="text-xs text-gray-500 mt-2">We will deliver your food within 30 minutes in your town, if we would.</p>
+        <a href="#" class="inline-block mt-4 text-xs font-semibold text-gray-800 hover:text-red-500">Read More →</a>
+      </div>
+
+      <div class="w-full md:w-1/3 bg-white rounded-3xl border border-gray-100 shadow-xl p-8 text-center">
+        <div class="w-20 h-20 rounded-full bg-white shadow-md mx-auto flex items-center justify-center text-3xl">📍</div>
+        <h3 class="mt-5 font-bold text-red-500">Track Your Order</h3>
+        <p class="text-xs text-gray-500 mt-2">We will deliver your food within 30 minutes in your town, if we would.</p>
+        <a href="#" class="inline-block mt-4 text-xs font-semibold text-gray-800 hover:text-red-500">Read More →</a>
+      </div>
+
+      <div class="w-full md:w-1/3 bg-white rounded-3xl border border-gray-100 shadow-sm p-8 text-center">
+        <div class="w-20 h-20 rounded-full bg-white shadow-md mx-auto flex items-center justify-center text-3xl">🛍️</div>
+        <h3 class="mt-5 font-bold text-red-500">Collect Your Order</h3>
+        <p class="text-xs text-gray-500 mt-2">We will deliver your food within 30 minutes in your town, if we would.</p>
+        <a href="#" class="inline-block mt-4 text-xs font-semibold text-gray-800 hover:text-red-500">Read More →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EAT HEALTHY SECTION -->
+  <section class="max-w-6xl mx-auto px-6 py-16 flex flex-col lg:flex-row items-center gap-10">
+    <!-- Left info -->
+    <div class="w-full lg:w-1/3">
+      <div class="w-28 bg-white rounded-2xl shadow-md border border-gray-100 p-3 text-center mb-6">
+        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=160&h=160&fit=crop" alt="Chicken biryani" class="w-12 h-12 rounded-full object-cover mx-auto -mt-6 border-2 border-white shadow">
+        <p class="mt-2 text-xs font-semibold text-red-500">Chicken biryani</p>
+      </div>
+      <p class="text-xs text-gray-500 leading-relaxed">
+        The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested.
+      </p>
+      <a href="#" class="inline-block mt-6 bg-red-500 hover:bg-red-600 text-white text-xs font-medium px-6 py-3 rounded-lg shadow-md shadow-red-200">
+        Read More →
+      </a>
+    </div>
+
+    <!-- Center image -->
+    <div class="w-full lg:w-1/3 text-center">
+      <h2 class="text-2xl font-extrabold mb-4 text-left">Eat Healthy, Stay<br>Healthy</h2>
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&h=500&fit=crop" alt="Healthy Food" class="w-full h-64 object-cover rounded-[40px] shadow-lg">
+    </div>
+
+    <!-- Right news -->
+    <div class="w-full lg:w-1/3 space-y-6">
+      <div class="border-b border-gray-100 pb-5">
+        <p class="text-[11px] text-gray-400">2 days ago</p>
+        <h4 class="font-bold text-sm mt-1">Meet Deanna Cook, a Kids Cookbook Author</h4>
+        <div class="flex items-center gap-3 mt-3">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop" alt="Author" class="w-9 h-9 rounded-full object-cover">
+          <div class="border-l-2 border-red-400 pl-3">
+            <p class="text-xs font-semibold">Md. Athik Foisal</p>
+            <p class="text-[10px] text-gray-400">UI/UX Designer</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-[11px] text-gray-400">2 days ago</p>
+        <h4 class="font-bold text-sm mt-1">Meet Deanna Cook, a Kids Cookbook Author</h4>
+        <div class="flex items-center gap-3 mt-3">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop" alt="Author" class="w-9 h-9 rounded-full object-cover">
+          <div class="border-l-2 border-red-400 pl-3">
+            <p class="text-xs font-semibold">Md. Athik Foisal</p>
+            <p class="text-[10px] text-gray-400">UI/UX Designer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMERS REACTION -->
+  <section id="reaction" class="max-w-6xl mx-auto px-6 py-16 flex flex-col lg:flex-row items-center gap-12">
+    <div class="w-full lg:w-1/2 flex justify-center relative">
+      <div class="w-72 h-72 rounded-full bg-red-500 absolute -top-4"></div>
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&h=500&fit=crop" alt="Customer" class="w-72 h-80 object-cover rounded-3xl relative z-10 shadow-xl">
+    </div>
+
+    <div class="w-full lg:w-1/2">
+      <h2 class="text-3xl font-extrabold">
+        Customers <span class="underline-wave">Reaction</span>
+      </h2>
+
+      <div class="mt-8 bg-white rounded-2xl border border-gray-100 shadow-lg p-6">
+        <div class="flex items-center justify-between text-[11px]">
+          <span class="bg-green-100 text-green-700 font-medium px-2.5 py-1 rounded">✓ Verified Purchase</span>
+          <span class="text-gray-400">23 Nov 2021</span>
+        </div>
+
+        <p class="mt-4 text-sm italic text-gray-700 leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor.
+        </p>
+
+        <div class="mt-5 flex items-center gap-3">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop" alt="Md. Athik Foisal" class="w-11 h-11 rounded-full object-cover shadow">
+          <div class="border-l-2 border-red-400 pl-3">
+            <p class="font-bold text-sm">Md. Athik Foisal</p>
+            <p class="text-[11px] text-gray-400">UI/UX Designer</p>
+            <p class="text-yellow-400 text-xs">★★★★★</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-between">
+        <button class="w-12 h-9 rounded-lg border border-gray-200 text-gray-400 hover:bg-gray-50">←</button>
+        <button class="w-12 h-9 rounded-lg bg-red-500 text-white shadow">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-red-100 mt-12">
+    <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row justify-between gap-10">
+      <div class="max-w-xs">
+        <div class="w-9 h-9 rounded-full bg-red-500 text-white font-bold text-lg flex items-center justify-center">F</div>
+        <p class="mt-4 text-xs text-gray-500 leading-relaxed">
+          Design amazing digital experiences that create more happy in the world.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-12 text-xs">
+        <div>
+          <p class="font-semibold text-gray-400 mb-3">Product</p>
+          <ul class="space-y-2 text-gray-600">
+            <li><a href="#" class="text-red-500 font-medium">Home</a></li>
+            <li><a href="#" class="hover:text-red-500">Products <span class="bg-red-500 text-white text-[9px] px-1.5 py-0.5 rounded-full ml-1">New</span></a></li>
+            <li><a href="#" class="hover:text-red-500">About</a></li>
+            <li><a href="#" class="hover:text-red-500">Contact</a></li>
+            <li><a href="#" class="hover:text-red-500">FAQ</a></li>
+            <li><a href="#" class="hover:text-red-500">Releases</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="font-semibold text-gray-400 mb-3">Social</p>
+          <ul class="space-y-2 text-gray-600">
+            <li><a href="#" class="hover:text-red-500">Twitter</a></li>
+            <li><a href="#" class="hover:text-red-500">LinkedIn</a></li>
+            <li><a href="#" class="hover:text-red-500">Facebook</a></li>
+            <li><a href="#" class="hover:text-red-500">GitHub</a></li>
+            <li><a href="#" class="hover:text-red-500">AngelList</a></li>
+            <li><a href="#" class="hover:text-red-500">Dribbble</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="font-semibold text-gray-400 mb-3">Legal</p>
+          <ul class="space-y-2 text-gray-600">
+            <li><a href="#" class="hover:text-red-500">Terms</a></li>
+            <li><a href="#" class="hover:text-red-500">Privacy</a></li>
+            <li><a href="#" class="hover:text-red-500">Cookies</a></li>
+            <li><a href="#" class="hover:text-red-500">Licenses</a></li>
+            <li><a href="#" class="hover:text-red-500">Settings</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-red-100">
+      <div class="max-w-6xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between text-[11px] text-gray-400 gap-3">
+        <p>© 2022 Falcon Thought. All rights reserved.</p>
+        <div class="flex gap-4">
+          <a href="#" class="hover:text-gray-600">Twitter</a>
+          <a href="#" class="hover:text-gray-600">LinkedIn</a>
+          <a href="#" class="hover:text-gray-600">Facebook</a>
+          <a href="#" class="hover:text-gray-600">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
